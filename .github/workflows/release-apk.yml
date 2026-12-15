@@ -2,11 +2,6 @@ name: Build & Release Waleed AI APK
 
 on:
   push:
-    branches:
-      - main
-      - master
-    tags:
-      - "v*"
   workflow_dispatch:
 
 permissions:
