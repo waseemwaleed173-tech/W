@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Waleed AI</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_server">Server</string>
+    <string name="hero_banner_desc">Waleed AI Video Maker studio banner</string>
+    <string name="empty_reels_desc">No rendered video jobs yet</string>
+    <string name="default_server_url">http://10.0.2.2:3000</string>
+</resources>

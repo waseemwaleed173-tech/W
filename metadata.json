@@ -1,0 +1,6 @@
+{
+  "name": "Waleed AI",
+  "description": "Android studio client for Waleed AI Video Maker: author Roman Urdu and cinematic stories, configure aspect ratio and duration, track scene-by-scene rendering, and stream or download finished videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
